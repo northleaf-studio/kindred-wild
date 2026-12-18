@@ -10,7 +10,7 @@
 <meta property="og:description" content="Real Australian animals, real learning, right in your school hall.">
 <meta property="og:image" content="img/barn-owl.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="img/forest.webp">
 <style>
 :root{--ink:#0b100d;--ink2:#111a15;--leaf:#1b2b22;--sage:#9bb39f;--bone:#f2ebdd;--bone2:#d9d0bf;--ochre:#d9903f;--ochre2:#f0b467;--ember:#e0673a;--line:rgba(242,235,221,.12);--glass:rgba(17,26,21,.62);--r:22px;--ease:cubic-bezier(.2,.7,.1,1)}
@@ -20,10 +20,10 @@ body{background:var(--ink);color:var(--bone);font:400 16px/1.6 Inter,system-ui,s
 img{display:block;max-width:100%}
 a{color:inherit}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-.serif{font-family:Fraunces,Georgia,serif}
+.serif{font-family:"Playfair Display",Georgia,serif}
 .wrap{width:min(1200px,100% - 40px);margin:0 auto}
 .eyebrow{font:600 12px/1 Inter;letter-spacing:.22em;text-transform:uppercase;color:var(--ochre2)}
-h2.big{font:400 clamp(36px,6vw,76px)/1.02 Fraunces,serif;letter-spacing:-.02em;margin:14px 0 18px}
+h2.big{font:400 clamp(36px,6vw,76px)/1.02 "Playfair Display",serif;letter-spacing:-.02em;margin:14px 0 18px}
 h2.big em{font-style:italic;color:var(--ochre2)}
 .lead{color:var(--bone2);font-size:clamp(16px,1.6vw,19px);max-width:620px}
 section{position:relative;padding:clamp(80px,11vw,150px) 0}
@@ -39,7 +39,7 @@ section{position:relative;padding:clamp(80px,11vw,150px) 0}
 .nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .4s,backdrop-filter .4s,border-color .4s;border-bottom:1px solid transparent}
 .nav.solid{background:rgba(11,16,13,.72);backdrop-filter:blur(16px) saturate(1.3);border-color:var(--line)}
 .nav .wrap{display:flex;align-items:center;gap:28px;height:74px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:500 22px Fraunces,serif;letter-spacing:-.01em}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:500 22px "Playfair Display",serif;letter-spacing:-.01em}
 .logo svg{width:34px;height:34px}
 .nav nav{display:flex;gap:26px;margin-left:auto;font-size:14px;color:var(--bone2)}
 .nav nav a{text-decoration:none;position:relative;padding:6px 0}
@@ -50,7 +50,7 @@ section{position:relative;padding:clamp(80px,11vw,150px) 0}
 @media(max-width:940px){.nav nav{display:none}.nav .cta-nav{display:none}.burger{display:flex}}
 .drawer{visibility:hidden;position:fixed;inset:0;z-index:60;background:rgba(8,12,10,.96);backdrop-filter:blur(10px);display:flex;flex-direction:column;justify-content:center;padding:40px;gap:8px;opacity:0;pointer-events:none;transition:opacity .4s}
 .drawer.open{opacity:1;pointer-events:auto;visibility:visible}
-.drawer a{font:400 38px/1.25 Fraunces,serif;text-decoration:none}
+.drawer a{font:400 38px/1.25 "Playfair Display",serif;text-decoration:none}
 .drawer .x{position:absolute;top:18px;right:20px;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);font-size:22px}
 
 /* hero night walk */
@@ -69,11 +69,11 @@ section{position:relative;padding:clamp(80px,11vw,150px) 0}
 .spot .face{position:absolute;left:-66px;top:-66px;width:132px;height:132px;border-radius:50%;overflow:hidden;border:2px solid var(--ochre2);box-shadow:0 0 0 6px rgba(240,180,103,.15),0 20px 60px rgba(0,0,0,.6);transform:scale(.3);opacity:0;transition:transform .7s var(--ease),opacity .5s}
 .spot .face img{width:100%;height:100%;object-fit:cover}
 .spot .tag{position:absolute;left:50%;top:76px;transform:translate(-50%,8px);white-space:nowrap;background:rgba(10,14,12,.8);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:99px;padding:7px 14px;font-size:13px;opacity:0;transition:.5s var(--ease);text-align:center}
-.spot .tag b{display:block;font:500 15px Fraunces,serif;color:var(--ochre2)}
+.spot .tag b{display:block;font:500 15px "Playfair Display",serif;color:var(--ochre2)}
 .spot.found .face{transform:scale(1);opacity:1}.spot.found .tag{opacity:1;transform:translate(-50%,0)}.spot.found .eyes{opacity:0}
 .hero-copy{position:absolute;left:0;right:0;bottom:clamp(34px,7vh,80px);z-index:5;pointer-events:none}
 .hero-copy .wrap>*{pointer-events:auto}
-.hero h1{font:300 clamp(46px,8.6vw,124px)/.95 Fraunces,serif;letter-spacing:-.035em;max-width:900px;margin:16px 0 20px}
+.hero h1{font:400 clamp(44px,8vw,116px)/1 "Playfair Display",serif;letter-spacing:-.035em;max-width:900px;margin:16px 0 20px}
 .hero h1 em{font-style:italic;font-weight:400;background:linear-gradient(100deg,var(--ochre2),var(--ember));-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero p.sub{max-width:520px;color:var(--bone2);font-size:clamp(15px,1.5vw,18px)}
 .hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
@@ -87,13 +87,13 @@ section{position:relative;padding:clamp(80px,11vw,150px) 0}
 @keyframes wig{50%{transform:translateX(6px) rotate(-8deg)}}
 .allfound{visibility:hidden;position:absolute;left:50%;top:44%;transform:translate(-50%,-50%) scale(.9);z-index:7;text-align:center;opacity:0;pointer-events:none;transition:.8s var(--ease);background:rgba(10,14,12,.72);backdrop-filter:blur(14px);border:1px solid var(--line);padding:26px 30px;border-radius:24px;width:min(440px,88vw)}
 .allfound.show{visibility:visible;opacity:1;transform:translate(-50%,-50%) scale(1);pointer-events:auto}
-.allfound h3{font:400 30px/1.1 Fraunces,serif;margin:8px 0}
+.allfound h3{font:400 30px/1.1 "Playfair Display",serif;margin:8px 0}
 .allfound p{color:var(--bone2);font-size:15px;margin-bottom:16px}
 @media(max-width:700px){.finder{top:84px;left:20px;right:auto}.hero{cursor:auto}.torchdot{display:none}.hero h1{margin-top:10px}.hero .moon{width:54px;height:54px;right:22px;top:88px}.spot .face{left:-42px;top:-42px;width:84px;height:84px}.spot .tag{display:none}.hero-copy{bottom:28px}}
 
 /* marquee */
 .marquee{border-block:1px solid var(--line);overflow:hidden;background:var(--ink2);padding:18px 0}
-.marquee .track{display:flex;gap:56px;width:max-content;animation:mq 38s linear infinite;white-space:nowrap;font:400 19px Fraunces,serif;color:var(--bone2)}
+.marquee .track{display:flex;gap:56px;width:max-content;animation:mq 38s linear infinite;white-space:nowrap;font:400 19px "Playfair Display",serif;color:var(--bone2)}
 .marquee .track span{display:flex;align-items:center;gap:56px}
 .marquee .track span::after{content:"✦";color:var(--ochre);font-size:13px}
 @keyframes mq{to{transform:translateX(-50%)}}
@@ -103,9 +103,9 @@ section{position:relative;padding:clamp(80px,11vw,150px) 0}
 .why{position:relative;padding:30px 26px 28px;border-radius:var(--r);background:linear-gradient(160deg,rgba(255,255,255,.05),rgba(255,255,255,.01));border:1px solid var(--line);overflow:hidden;transition:transform .5s var(--ease),border-color .4s}
 .why:hover{transform:translateY(-6px);border-color:rgba(240,180,103,.4)}
 .why::before{content:"";position:absolute;inset:auto -40% -60% auto;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(217,144,63,.22),transparent 70%)}
-.why .num{font:300 64px/1 Fraunces,serif;color:var(--ochre2);letter-spacing:-.03em}
+.why .num{font:300 64px/1 "Playfair Display",serif;color:var(--ochre2);letter-spacing:-.03em}
 .why .num small{font-size:22px;margin-left:4px;color:var(--bone2)}
-.why h3{font:500 20px/1.25 Fraunces,serif;margin:16px 0 8px}
+.why h3{font:500 20px/1.25 "Playfair Display",serif;margin:16px 0 8px}
 .why p{color:var(--bone2);font-size:14.5px}
 @media(max-width:980px){.why-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.why-grid{grid-template-columns:1fr}}
@@ -138,16 +138,16 @@ section{position:relative;padding:clamp(80px,11vw,150px) 0}
 .acard:hover .shine{opacity:1}
 .face-f .meta{position:absolute;left:18px;right:18px;bottom:16px;z-index:3}
 .face-f .meta small{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--ochre2)}
-.face-f .meta h3{font:400 clamp(20px,2.2vw,26px)/1.1 Fraunces,serif;margin-top:4px}
+.face-f .meta h3{font:400 clamp(20px,2.2vw,26px)/1.1 "Playfair Display",serif;margin-top:4px}
 .face-f .badge{position:absolute;top:14px;left:14px;z-index:3;display:flex;gap:6px}
 .face-f .badge span{font-size:11px;padding:5px 10px;border-radius:99px;background:rgba(10,14,12,.65);backdrop-filter:blur(6px);border:1px solid var(--line)}
 .face-f .turn{position:absolute;top:14px;right:14px;z-index:3;width:34px;height:34px;border-radius:50%;background:rgba(10,14,12,.65);border:1px solid var(--line);display:grid;place-items:center}
 .face-b{overflow:auto;transform:rotateY(180deg);background:linear-gradient(160deg,#1c2c23,#0f1712);padding:22px 20px;display:flex;flex-direction:column;gap:10px}
-.face-b h3{font:400 22px/1.1 Fraunces,serif;color:var(--ochre2)}
+.face-b h3{font:400 22px/1.1 "Playfair Display",serif;color:var(--ochre2)}
 .face-b .latin{font-style:italic;color:var(--sage);font-size:13px;margin-top:-6px}
 .face-b dl{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;font-size:13px;margin-top:4px}
 .face-b dt{color:var(--sage)}.face-b dd{color:var(--bone)}
-.face-b .wow{margin-top:auto;font:italic 400 15px/1.35 Fraunces,serif;color:var(--bone);border-top:1px solid var(--line);padding-top:10px}
+.face-b .wow{margin-top:auto;font:italic 400 15px/1.35 "Playfair Display",serif;color:var(--bone);border-top:1px solid var(--line);padding-top:10px}
 .feel{display:flex;gap:6px;flex-wrap:wrap}
 .feel span{font-size:11px;padding:4px 9px;border-radius:99px;border:1px solid rgba(240,180,103,.4);color:var(--ochre2)}
 @media(max-width:760px){.face-b .latin,.face-b .feel{display:none}.face-b{padding:14px 13px;gap:6px}.face-b dl{font-size:11.5px;gap:3px 8px}.face-b .wow{font-size:12.5px}.face-b h3{font-size:18px}.face-f .badge{display:none}}
@@ -156,8 +156,8 @@ section{position:relative;padding:clamp(80px,11vw,150px) 0}
 .prog{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(30px,5vw,70px);align-items:center;margin-top:56px}
 .ptabs{display:flex;flex-direction:column;gap:6px}
 .ptab{text-align:left;padding:20px 22px;border-radius:18px;border:1px solid transparent;transition:.4s var(--ease);display:grid;grid-template-columns:44px 1fr;gap:4px 14px;align-items:center}
-.ptab .n{grid-row:span 2;font:300 30px Fraunces,serif;color:var(--sage);transition:.4s}
-.ptab b{font:500 21px Fraunces,serif;font-weight:500}
+.ptab .n{grid-row:span 2;font:300 30px "Playfair Display",serif;color:var(--sage);transition:.4s}
+.ptab b{font:500 21px "Playfair Display",serif;font-weight:500}
 .ptab span{font-size:14px;color:var(--bone2);max-height:0;overflow:hidden;transition:max-height .6s var(--ease)}
 .ptab.on{background:linear-gradient(120deg,rgba(217,144,63,.14),rgba(255,255,255,.02));border-color:rgba(240,180,103,.3)}
 .ptab.on .n{color:var(--ochre2)}
@@ -169,7 +169,7 @@ section{position:relative;padding:clamp(80px,11vw,150px) 0}
 .pfacts{position:absolute;left:20px;right:20px;bottom:20px;z-index:2;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .pfacts div{background:rgba(10,14,12,.6);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:14px;padding:12px}
 .pfacts small{display:block;font-size:11px;color:var(--sage);letter-spacing:.12em;text-transform:uppercase}
-.pfacts b{font:500 17px Fraunces,serif}
+.pfacts b{font:500 17px "Playfair Display",serif}
 @media(max-width:900px){.prog{grid-template-columns:1fr}.pview{aspect-ratio:4/3.4;order:-1}}
 
 /* builder */
@@ -177,16 +177,16 @@ section{position:relative;padding:clamp(80px,11vw,150px) 0}
 .bwrap{display:grid;grid-template-columns:1fr 1.05fr;gap:28px;margin-top:50px;align-items:start}
 .bpanel{border-radius:28px;border:1px solid var(--line);background:rgba(255,255,255,.03);padding:30px}
 .bq{margin-bottom:26px}
-.bq label{display:block;font:500 19px Fraunces,serif;margin-bottom:12px}
+.bq label{display:block;font:500 19px "Playfair Display",serif;margin-bottom:12px}
 .bq label small{font:400 13px Inter;color:var(--sage);margin-left:6px}
 .opts{display:flex;flex-wrap:wrap;gap:8px}
 .range{display:flex;align-items:center;gap:16px}
 .range input{flex:1;accent-color:var(--ochre);height:30px}
-.range output{font:400 34px Fraunces,serif;min-width:70px;color:var(--ochre2)}
+.range output{font:400 34px "Playfair Display",serif;min-width:70px;color:var(--ochre2)}
 .plan{position:sticky;top:96px;border-radius:28px;overflow:hidden;border:1px solid rgba(240,180,103,.35);background:linear-gradient(160deg,#20301f,#121a15 55%);box-shadow:0 40px 100px -40px rgba(0,0,0,.8)}
 .plan .top{padding:26px 28px 20px;border-bottom:1px dashed var(--line);position:relative}
 .plan .top small{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ochre2)}
-.plan .top h3{font:400 30px/1.1 Fraunces,serif;margin:8px 0 6px}
+.plan .top h3{font:400 30px/1.1 "Playfair Display",serif;margin:8px 0 6px}
 .plan .top p{color:var(--bone2);font-size:14px}
 .stamp{position:absolute;right:22px;top:22px;width:78px;height:78px;border-radius:50%;border:1.5px dashed var(--ochre2);display:grid;place-items:center;text-align:center;font:600 10px/1.2 Inter;letter-spacing:.12em;color:var(--ochre2);transform:rotate(-12deg)}
 .lineup{display:flex;padding:18px 28px 6px;gap:0}
@@ -197,7 +197,7 @@ section{position:relative;padding:clamp(80px,11vw,150px) 0}
 .runsheet li{list-style:none;display:grid;grid-template-columns:62px 1fr;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
 .runsheet li b{font:500 14px Inter;color:var(--ochre2)}
 .goals{padding:14px 28px 4px;font-size:14px;color:var(--bone2)}
-.goals h4{font:500 15px Fraunces,serif;color:var(--bone);margin-bottom:6px}
+.goals h4{font:500 15px "Playfair Display",serif;color:var(--bone);margin-bottom:6px}
 .goals li{margin-left:18px;margin-bottom:3px}
 .plan .acts{display:flex;gap:10px;padding:20px 28px 26px;flex-wrap:wrap}
 .plan .acts .btn{padding:13px 20px;font-size:14px}
@@ -213,7 +213,7 @@ section{position:relative;padding:clamp(80px,11vw,150px) 0}
 .tick{display:grid;grid-template-columns:42px 1fr;gap:14px;align-items:start}
 .tick i{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;background:rgba(217,144,63,.13);border:1px solid rgba(240,180,103,.3)}
 .tick i svg{width:20px;height:20px;stroke:var(--ochre2)}
-.tick b{display:block;font:500 17px Fraunces,serif}
+.tick b{display:block;font:500 17px "Playfair Display",serif}
 .tick span{font-size:14px;color:var(--bone2)}
 @media(max-width:900px){.care{grid-template-columns:1fr}}
 
@@ -222,19 +222,19 @@ section{position:relative;padding:clamp(80px,11vw,150px) 0}
 .steps::before{content:"";position:absolute;left:0;right:0;top:27px;height:1px;background:var(--line)}
 .steps .bar{position:absolute;left:0;top:27px;height:2px;width:calc(var(--p,0)*100%);background:linear-gradient(90deg,var(--ochre2),var(--ember));transition:width .2s linear;box-shadow:0 0 12px rgba(240,180,103,.6)}
 .step{position:relative}
-.step .dot{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--ink);border:1px solid var(--line);font:400 22px Fraunces,serif;transition:.5s}
+.step .dot{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--ink);border:1px solid var(--line);font:400 22px "Playfair Display",serif;transition:.5s}
 .step.on .dot{background:linear-gradient(135deg,var(--ochre2),var(--ember));color:#1a0f05;border-color:transparent;box-shadow:0 0 30px rgba(240,180,103,.5)}
-.step h3{font:500 19px Fraunces,serif;margin:18px 0 6px}
+.step h3{font:500 19px "Playfair Display",serif;margin:18px 0 6px}
 .step p{font-size:14px;color:var(--bone2)}
 @media(max-width:900px){.steps{grid-template-columns:1fr;gap:26px;padding-left:76px}.steps::before{left:27px;right:auto;top:0;bottom:0;width:1px;height:auto}.steps .bar{left:27px;top:0;width:2px;height:calc(var(--p,0)*100%)}.step .dot{position:absolute;left:-76px;top:0}.step h3{margin-top:12px}}
 
 /* curriculum */
 .years{display:flex;gap:8px;flex-wrap:wrap;margin-top:40px}
-.year{width:58px;height:58px;border-radius:50%;border:1px solid var(--line);font:400 18px Fraunces,serif;transition:.35s}
+.year{width:58px;height:58px;border-radius:50%;border:1px solid var(--line);font:400 18px "Playfair Display",serif;transition:.35s}
 .year.on{background:var(--bone);color:var(--ink)}
 .cur{margin-top:26px;display:grid;grid-template-columns:1.2fr 1fr;gap:20px}
 .cur .box{border-radius:24px;border:1px solid var(--line);padding:28px;background:rgba(255,255,255,.03)}
-.cur h3{font:400 28px/1.15 Fraunces,serif;margin-bottom:10px}
+.cur h3{font:400 28px/1.15 "Playfair Display",serif;margin-bottom:10px}
 .cur p{color:var(--bone2)}
 .cur ul{margin-top:12px;display:grid;gap:8px}
 .cur li{list-style:none;font-size:14.5px;padding-left:22px;position:relative;color:var(--bone2)}
@@ -246,13 +246,13 @@ section{position:relative;padding:clamp(80px,11vw,150px) 0}
 
 /* voices */
 .voices{text-align:center}
-.voices .q{font:300 clamp(26px,3.6vw,46px)/1.2 Fraunces,serif;max-width:900px;margin:22px auto 0;font-style:italic}
+.voices .q{font:300 clamp(26px,3.6vw,46px)/1.2 "Playfair Display",serif;max-width:900px;margin:22px auto 0;font-style:italic}
 .voices .note{margin-top:22px;font-size:13px;color:var(--sage)}
 
 /* faq */
 .faq{max-width:860px;margin:40px auto 0}
 .qa{border-bottom:1px solid var(--line)}
-.qa button{width:100%;text-align:left;display:flex;justify-content:space-between;gap:20px;padding:24px 0;font:400 clamp(18px,2vw,22px) Fraunces,serif}
+.qa button{width:100%;text-align:left;display:flex;justify-content:space-between;gap:20px;padding:24px 0;font:400 clamp(18px,2vw,22px) "Playfair Display",serif}
 .qa button i{flex:0 0 30px;height:30px;border-radius:50%;border:1px solid var(--line);position:relative;transition:transform .4s var(--ease)}
 .qa button i::before,.qa button i::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.5px;background:var(--bone);transform:translate(-50%,-50%)}
 .qa button i::after{transform:translate(-50%,-50%) rotate(90deg)}
@@ -286,7 +286,7 @@ footer{padding:70px 0 40px;border-top:1px solid var(--line);background:var(--ink
 .ack .flags span{width:34px;height:22px;border-radius:3px}
 .ack p{font-size:14px;color:var(--bone2)}
 .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px;font-size:14px;color:var(--bone2)}
-.fgrid h4{font:500 16px Fraunces,serif;color:var(--bone);margin-bottom:12px}
+.fgrid h4{font:500 16px "Playfair Display",serif;color:var(--bone);margin-bottom:12px}
 .fgrid a{display:block;text-decoration:none;padding:3px 0}
 .fgrid a:hover{color:var(--ochre2)}
 .credits{margin-top:40px;font-size:12px;color:rgba(242,235,221,.45);line-height:1.8}
